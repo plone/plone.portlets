@@ -1,6 +1,6 @@
 from .. import PloneMessageFactory as _
 from ..portlets import base
-from plone.app.i18n.locales.browser.selector import LanguageSelector
+from plone.app.layout.viewlets.common import LanguageSelectorViewlet
 from plone.portlets.interfaces import IPortletDataProvider
 from Products.Five.browser.pagetemplatefile import ViewPageTemplateFile
 from zope.component import getMultiAdapter
@@ -19,7 +19,7 @@ class Assignment(base.Assignment):
 class Renderer(base.Renderer):
     def __init__(self, context, request, view, manager, data):
         base.Renderer.__init__(self, context, request, view, manager, data)
-        self.selector = LanguageSelector(context, request, None, None)
+        self.selector = LanguageSelectorViewlet(context, request, None, None)
         self.selector.update()
         self.languages = self.selector.languages()
 
