@@ -42,7 +42,6 @@ dependencies = [
     "feedparser",
     "five.customerize",
     "persistent",
-    "plone.app.i18n",
     "plone.app.layout",
     "plone.app.querystring",
     "plone.app.textfield",
