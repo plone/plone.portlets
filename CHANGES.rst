@@ -8,6 +8,28 @@ Changelog
 
 .. towncrier release notes start
 
+5.0.0a3 (2026-12-15)
+--------------------
+
+Bug fixes:
+
+
+- Security: RSS portlet: when downloading a feed, only connect to public IP addresses.
+  A host name may pass the url validator, but still resolve to an internal address.
+  Enforce the size limit for chunked responses, and read all chunks instead of only the last one.
+  Do not use the site link of the feed when it is not a normal http(s) url, for example a ``javascript:`` url.
+  @mauritsvanrees
+
+
+Internal:
+
+
+- Remove some deprecation warnings.
+  @ale-rt
+- Update configuration files.
+  [plone devs]
+
+
 5.0.0a2 (2026-11-03)
 --------------------
 
